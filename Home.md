@@ -5,3 +5,4 @@ Index
 1. Launch Browser : With and Without Downloaded driver exe's 
 2. WebDriver Navigation : navigate.forward() / navigate.back()
 3. Common WebDriver Settings : window maximize, implicit wait, delete Cookies, page load timeout
+4. Locators

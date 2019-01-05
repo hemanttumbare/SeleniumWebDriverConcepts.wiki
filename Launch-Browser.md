@@ -8,6 +8,7 @@
 >driver.get("https://www.google.com");`
 
  ## 2. WebDriverManger using Maven Dependency
+[GitHub Link](https://github.com/bonigarcia/webdrivermanager)
 `
     
 >WebDriverManager.chromedriver().setup();

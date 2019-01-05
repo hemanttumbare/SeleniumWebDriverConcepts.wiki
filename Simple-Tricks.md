@@ -6,3 +6,5 @@
 >>`WebElement products = driver.findElement(By.xpath("//a[text()='Products']"));
 
 >>String innerText = products.getAttribute("innerText");`
+
+

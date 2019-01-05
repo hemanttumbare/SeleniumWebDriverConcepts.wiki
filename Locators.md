@@ -2,7 +2,7 @@
 ### 1. By ID  : [Java_Code](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ById.java)
 ### 2. By XPath
 ### 3. By CSS
-### 4. By Name
+### 4. By Name : [Java_Code](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByName.java)
 ### 5. By Link Text
 ### 6. By Partial Link Text
 ### 7. By Class Name

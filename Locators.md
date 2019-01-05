@@ -11,6 +11,7 @@
 `WebElement wayToBank = driver.findElement(By.partialLinkText("Ways to"));`[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByLinkAndPartialLinkText.java)
 ### 7. By Class Name
 ### 8. By TagName
+`List<WebElement> listOfAnchortags = driver.findElements(By.tagName("a"));`[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByTagName.java)
 ### 9. By IdOrName
 ### 10. By All
 ### 11. By Chained

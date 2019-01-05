@@ -2,6 +2,6 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 
 Index 
 
-1. Launch WebDriver : Downloaded driver exe & WebDrivermanager
-2. WebDriver Navigation 
-3. Common WebDriver Settings
+1. Launch Browser : With and Without Downloaded driver exe's 
+2. WebDriver Navigation : navigate.forward() / navigate.back()
+3. Common WebDriver Settings : window maximize, implicit wait, delete Cookies, page load timeout

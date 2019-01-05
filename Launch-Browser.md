@@ -17,7 +17,7 @@
 
 >driver.get("https://www.google.com");`
 
-### [Latest_Maven_Repo_Link](https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager)
+[Latest_Maven_Dependency_Link](https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager)
 Add below dependency to your pom.xml
 
 `

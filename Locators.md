@@ -41,8 +41,8 @@ Xpath=//*[@type='submit']//preceding::input
 
 Xpath=//*[@type='submit']//following-sibling::input
 
-Xpath=//*[@id='rt-feature']//parent::div
-		`
+Xpath=//*[@id='rt-feature']//parent::div`
+
 [Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByXpath.java)
 ### 3. By CSS
 ### 4. By Name : 

@@ -3,7 +3,9 @@
  ## 2. WebDriverManger using Maven Dependency
 
 ### [Latest_Maven_Repo_Link](https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager)
-  `
+Add below dependency to your pom.xml
+
+`
 >     <dependency>
 >     <groupId>io.github.bonigarcia</groupId>
 >     <artifactId>webdrivermanager</artifactId>

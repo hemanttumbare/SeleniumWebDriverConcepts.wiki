@@ -7,4 +7,5 @@
 
 >>String innerText = products.getAttribute("innerText");`
 
+[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/SimpleTricks/GetAttributeValueOfTag.java)
 

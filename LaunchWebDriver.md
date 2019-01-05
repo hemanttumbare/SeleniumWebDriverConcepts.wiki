@@ -1,4 +1,4 @@
-# There are two ways
+# There are following ways
  ## 1. Manually Download Driver Binaries.
  ## 2. WebDriverManger using Maven Dependency
 

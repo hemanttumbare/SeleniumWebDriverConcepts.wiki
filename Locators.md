@@ -52,6 +52,7 @@ Xpath=//*[@id='rt-feature']//parent::div`
 ### 6. By Partial Link Text : 
 `WebElement wayToBank = driver.findElement(By.partialLinkText("Ways to"));`[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByLinkAndPartialLinkText.java)
 ### 7. By Class Name
+`WebElement searchBox = driver.findElement(By.className("pl-login-box"));` [Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByClassName.java)
 ### 8. By TagName
 `List<WebElement> listOfAnchortags = driver.findElements(By.tagName("a"));`[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByTagName.java)
 ### 9. By IdOrName

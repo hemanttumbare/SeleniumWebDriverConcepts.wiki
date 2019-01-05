@@ -18,7 +18,6 @@
 >driver.get("https://www.google.com");`
 
 Add below dependency to your pom.xml
-
 `
 >     <dependency>
 >     <groupId>io.github.bonigarcia</groupId>

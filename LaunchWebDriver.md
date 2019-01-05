@@ -1,17 +1,20 @@
 # There are following ways
  ## 1. Manually Download Driver Binaries.
 `
+>System.setProperty("webdriver.chrome.driver", "./src/main/Resources/chromedriver.exe");
 
-`
+>driver = new ChromeDriver();
+
+>driver.get("https://www.google.com");`
+
  ## 2. WebDriverManger using Maven Dependency
 `
-    WebDriverManager.chromedriver().setup();
+    
+>WebDriverManager.chromedriver().setup();
   
-    driver = new ChromeDriver();
+>driver = new ChromeDriver();
 
-    driver.get("https://www.google.com");
-
-`
+>driver.get("https://www.google.com");`
 
 ### [Latest_Maven_Repo_Link](https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager)
 Add below dependency to your pom.xml
@@ -21,8 +24,7 @@ Add below dependency to your pom.xml
 >     <groupId>io.github.bonigarcia</groupId>
 >     <artifactId>webdrivermanager</artifactId>
 >     <version>3.1.1</version>
->     </dependency>
-`
+>     </dependency>`
 
 [Java Code Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/BasicSelenium/LaunchBrowser.java)
 

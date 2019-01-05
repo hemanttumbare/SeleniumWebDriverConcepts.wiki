@@ -1,12 +1,15 @@
 # There are following ways
  ## 1. Manually Download Driver Binaries.
+`
+
+`
  ## 2. WebDriverManger using Maven Dependency
 `
-  WebDriverManager.chromedriver().setup();
+    WebDriverManager.chromedriver().setup();
   
-  driver = new ChromeDriver();
+    driver = new ChromeDriver();
 
-  driver.get("https://www.google.com");
+    driver.get("https://www.google.com");
 
 `
 

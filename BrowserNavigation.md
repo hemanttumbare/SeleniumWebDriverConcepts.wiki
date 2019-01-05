@@ -9,4 +9,4 @@
 driver.navigate().forward();
 `
 
-[Java Code Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/BrowserNavigtion.java)
+[Java Code Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/BasicSelenium/BrowserNavigtion.java)

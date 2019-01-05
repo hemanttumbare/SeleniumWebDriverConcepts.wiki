@@ -13,5 +13,5 @@ Add below dependency to your pom.xml
 >     </dependency>
 `
 
-[Java Code Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/LaunchBrowser.java)
+[Java Code Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/BasicSelenium/LaunchBrowser.java)
 

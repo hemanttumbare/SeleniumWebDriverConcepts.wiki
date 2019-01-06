@@ -6,3 +6,4 @@ Index
 2. WebDriver Navigation : navigate.forward() / navigate.back()
 3. Common WebDriver Settings : window maximize, implicit wait, delete Cookies, page load timeout
 4. Locators
+5. Actions Class

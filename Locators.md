@@ -45,6 +45,24 @@ Xpath=//*[@id='rt-feature']//parent::div`
 
 [Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByXpath.java)
 ### 3. By CSS
+`WebElement searchBoxbyId = driver.findElement(By.cssSelector("input#Search"));
+ 
+ WebElement searchBoxByClass = driver.findElement(By.cssSelector("input.ui-autocomplete-input"));
+
+ WebElement applyOnlineBtn = driver.findElement(By.cssSelector("div.btn.inline-btn.services"));
+
+ WebElement closeBox = driver.findElement(By.cssSelector("div.slvj-close-icon"));
+
+ WebElement products = driver.findElement(By.cssSelector("a[rel='ct_ctnr'][href='/Personal-Banking/products.page?']"));
+ 
+WebElement applyonline = driver.findElement(By.cssSelector("a[rel*='ctnr'][href$='/Personal-Banking/apply-online/index.page?']"));
+
+WebElement wayToBank = driver.findElement(By.cssSelector("a[href^='/Personal-Banking/connect.page']"));
+
+WebElement getInTouch = driver.findElement(By.cssSelector("a[rel$='_ctnr'][href='/customer-care.page?']"));
+
+WebElement carInsLink  = driver.findElement(By.cssSelector("a:contains('Customer Care Numbers')"));`
+
 ### 4. By Name : 
 `WebElement searchBox = driver.findElement(By.name("token"));`[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByName.java)
 ### 5. By Link Text : 

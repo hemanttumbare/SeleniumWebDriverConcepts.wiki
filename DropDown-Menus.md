@@ -32,3 +32,5 @@ List<WebElement> dayList = dayMenu.getOptions();
 List<WebElement> list = driver.findElements(By.xpath("//select[@id='day']//option")); 
 
 `
+
+[Java_Code_link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/SelectClass/DropDownMenus.java)

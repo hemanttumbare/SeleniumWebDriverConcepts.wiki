@@ -12,3 +12,4 @@ Alert alert = driver.switchTo().alert();
 >alert.sendKeys("This is Alert Message");
 		
 `
+[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/JavaScriptAlerts/JavaScriptAlerts.java)

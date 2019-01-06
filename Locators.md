@@ -63,6 +63,7 @@ WebElement getInTouch = driver.findElement(By.cssSelector("a[rel$='_ctnr'][href=
 
 WebElement carInsLink  = driver.findElement(By.cssSelector("a:contains('Customer Care Numbers')"));`
 
+[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/CSS.java)
 ### 4. By Name : 
 `WebElement searchBox = driver.findElement(By.name("token"));`[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/Locators/ByName.java)
 ### 5. By Link Text : 

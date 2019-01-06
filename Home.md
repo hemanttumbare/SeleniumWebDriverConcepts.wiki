@@ -8,3 +8,4 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 6. DropDown Menus / Select
 7. Alerts
 8. Frames
+9. Window Handles

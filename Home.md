@@ -7,3 +7,4 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 5. Drag & Drop / KeyBoard Operations / Actions Class
 6. DropDown Menus / Select
 7. Alerts
+8. Frames

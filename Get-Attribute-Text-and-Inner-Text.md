@@ -1,6 +1,6 @@
 ## Get Attribute Value for a Tag
 
-<a rel="ct_ctnr" href="/Personal-Banking/products.page?" target="">Products</a>
+`<a rel="ct_ctnr" href="/Personal-Banking/products.page?" target="">Products</a>`
 
 >>`WebElement products = driver.findElement(By.xpath("//a[text()='Products']"));
 

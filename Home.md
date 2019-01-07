@@ -12,3 +12,4 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 10. Handing Dynamic Web Table
 11. Handing Dynamic WebElement
 12. Basic Authentication Pop Up
+13. Handle SSL Certificate

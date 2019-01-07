@@ -1,4 +1,4 @@
-## Use DesiredCapability (Deprecated) Or FirefoxOptions/ChromeOptions
+## Use DesiredCapabilities (Deprecated) Or FirefoxOptions/ChromeOptions
 
 ### Chrome
 `DesiredCapabilities cap = new DesiredCapabilities();

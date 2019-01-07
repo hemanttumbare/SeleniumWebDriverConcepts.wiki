@@ -9,5 +9,6 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 7. Alerts
 8. Frames
 9. Window Handles
-10. Handing Dynamic WebElements / Web Table
-11. Basic Authentication Pop Up
+10. Handing Dynamic Web Table
+11. Handing Dynamic WebElement
+12. Basic Authentication Pop Up

@@ -13,3 +13,4 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 11. Handing Dynamic WebElement
 12. Basic Authentication Pop Up
 13. Handle SSL Certificate
+14. Waits in Selenium : Implicit / Explicit 

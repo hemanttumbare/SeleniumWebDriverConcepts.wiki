@@ -14,4 +14,3 @@
 
 [Java_Code_Link_2](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/DynamicElements/WebTable1.java)
 
-# Handling Dynamic Element

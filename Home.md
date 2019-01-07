@@ -1,7 +1,7 @@
 Welcome to the SeleniumWebDriverConcepts wiki!
 
 1. Launch Browser : With and Without Downloaded driver exe's 
-2. WebDriver Navigation : navigate.forward() / navigate.back()
+2. WebDriver Navigation
 3. Common WebDriver Settings : window maximize, implicit wait, delete Cookies, page load timeout
 4. Locators
 5. Drag & Drop / KeyBoard Operations / Actions Class
@@ -9,5 +9,5 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 7. Alerts
 8. Frames
 9. Window Handles
-10. Handing Dynamic WebElements/ Web Table
-11. Basic Authentication PopUp
+10. Handing Dynamic WebElements / Web Table
+11. Basic Authentication Pop Up

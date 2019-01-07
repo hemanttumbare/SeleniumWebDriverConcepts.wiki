@@ -14,3 +14,4 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 12. Basic Authentication Pop Up
 13. Handle SSL Certificate
 14. Waits in Selenium : Implicit / Explicit 
+15. Handling Stale Element

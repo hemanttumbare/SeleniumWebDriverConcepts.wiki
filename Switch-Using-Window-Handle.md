@@ -1,7 +1,8 @@
 # Get Window Handle and Switch to New Window using that.
 
 `
-`String parentWindow = driver.getWindowHandle();`
+`
+String parentWindow = driver.getWindowHandle();`
 
 //Get list of all open window
 

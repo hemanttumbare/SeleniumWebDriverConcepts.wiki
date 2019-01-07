@@ -16,3 +16,4 @@ String parentWindow = driver.getWindowHandle();`
   	}`
 
 `
+[Java_Code_Link](https://github.com/hemanttumbare/SeleniumWebDriverConcepts/blob/master/WindowHandle/WIndowHandle.java)

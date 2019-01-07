@@ -9,3 +9,4 @@ Welcome to the SeleniumWebDriverConcepts wiki!
 7. Alerts
 8. Frames
 9. Window Handles
+10. Handing Dynamic WebElements
